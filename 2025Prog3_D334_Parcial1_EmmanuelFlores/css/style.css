@@ -1,0 +1,97 @@
+body
+{
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", sans-serif;
+}
+
+header {
+    background-color: #37a54c;
+    color: white;
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+button {
+    background-color: #37a54c;
+    border-radius: 8px;
+    height: 40px;
+    width: 120px;
+    border: 0.5px solid #d9d9d9;
+    color: white 
+}
+button:hover
+{
+    
+    background-color: #1c6329;
+}
+
+#barra-busqueda
+{
+    border: 0.5px solid #d9d9d9;
+    border-radius: 4px;
+    height: 25px;
+    width: 250px;
+}
+#footer-carrito
+{
+    display: flex;
+    width: 100vw;
+    margin: 50px;
+    justify-content: space-evenly;
+}
+
+#div-superior
+{
+    width: 50vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+
+#p-fruteria, #cantidad-productos
+{
+    margin-left: 30px;
+    margin-right: 30px;
+}
+.card-producto img{
+    width: 100px;
+    height: 100px;
+    object-fit: contain; /* Mantener la proporción*/
+    
+}
+
+.card-producto{
+    padding: 5px;
+    width: 200px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin: 8px;
+    border: 1.5px solid #d9d9d9;
+    border-radius: 2px;
+}
+
+#contenedor-productos{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+#contenedor-carrito{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
